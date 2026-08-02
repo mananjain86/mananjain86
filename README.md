@@ -44,8 +44,15 @@ forest areas on Hedera.
 Node.js/Express gateway (ML models by a teammate).
 `JavaScript` `Node.js` `Express`
 
-**[sudoku](https://github.com/mananjain86/sudoku)**: Sudoku game.
-`CSS`
+**[SmartMail](https://github.com/mananjain86/SmartMail)**: *AI email assistant.*
+Built a RAG pipeline to retrieve personalized writing rules and generate
+context-aware, style-consistent replies and summaries automatically.
+Engineered a multi-tier architecture linking a React frontend to a FastAPI
+backend, with a custom ingestion engine to vectorize and store user
+behavioral rules for persistent personalization across sessions. Gmail-
+integrated UI with Google OAuth for real-time inbox sync, one-click
+summarization, and interactive smart-reply composition.
+`React` `FastAPI` `LlamaIndex` `Gemini Flash` `Pinecone` `Google OAuth`
 
 ---
 
@@ -54,9 +61,9 @@ Node.js/Express gateway (ML models by a teammate).
 <h2><b>Connect With Me</b></h2>
 
 <!-- Swap the placeholder links below for your real ones -->
-<a href="mailto:YOUR_EMAIL@example.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/mananjain86"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="mailto:jainmanan707@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://linkedin.com/in/manan-jain-iit2636"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://x.com/TheMananJain"><img alt="X" src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white"/></a>
 
 </div>
 
@@ -73,9 +80,5 @@ Snake game: generates itself automatically once you add the GitHub Action.
 
 # 💻 Tech Stack:
 <p>
-<img src="https://skillicons.dev/icons?i=cpp,js,py,react,nodejs,express,mongodb,solidity,html,css,git,github,vscode"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mananjain86&show_icons=true&theme=default" alt="Manan's GitHub stats" />
+<img src="https://skillicons.dev/icons?i=cpp,js,py,react,nodejs,express,fastapi,mongodb,solidity,html,css,git,github,vscode"/>
 </p>
